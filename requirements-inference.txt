@@ -4,6 +4,10 @@ starlette==1.10.0
 uvicorn==0.49.0
 pydantic==2.13.2
 scikit-learn==1.6.1
+# demo-model scores_sha256 references are recorded per numpy version
+# (docs/course/containers/demo-model/scores-reference.json); numpy 2.5 needs Python 3.12.
+numpy==2.5.4; python_version >= "3.12"
+numpy==2.4.6; python_version < "3.12"
 skops==0.16.0
 PyYAML==6.0.2
 jsonschema==4.23.0
